@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+.ruff_cache/
+*.pyc
+*.fits
+*.fits.gz
+*.npz
+*.csv
+*.log
+*.part
+frames/
+ramps/
+tables/
+screened/
+.DS_Store
