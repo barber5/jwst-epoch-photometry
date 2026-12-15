@@ -234,6 +234,16 @@ def analyze(args):
                     - b[common]
                     - np.median(a[common] - b[common])
                 )
+                if sigma == WIDTHS[0] and label == "early_matched":
+                    write(
+                        "recovery_trials",
+                        {
+                            "ra": positions[common, 0],
+                            "dec": positions[common, 1],
+                            "recovered_late": recovered,
+                            "constant_difference": delta,
+                        },
+                    )
                 injections.append(
                     {
                         "profile_sigma_arcsec": sigma,
